@@ -1,9 +1,8 @@
 # Reserva de Salas
 
-Projeto Final de C216 (Sistemas Distribuídos): uma aplicação web para cadastrar salas e reservá-las
-por horário, sem deixar duas reservas ocuparem a mesma sala ao mesmo tempo.
+Projeto Final de C216: Aplicação web para cadastrar salas e reservá-las
 
-Vídeo demonstrativo: _link a ser adicionado_
+### Vídeo: https://youtu.be/7rStr2Dzc2A
 
 ## Objetivo e tema
 
